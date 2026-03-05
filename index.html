@@ -1,0 +1,2058 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng 8/3 – VIB Vietnam International Bank</title>
+    <meta name="description" content="Chúc mừng Ngày Quốc tế Phụ nữ 8/3 – Từ toàn thể VIB Vietnam International Bank">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ========== CSS RESET & BASE ========== */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        :root {
+            --pink-light: #fce4ec;
+            --pink: #f8bbd0;
+            --pink-deep: #e91e8c;
+            --pink-accent: #ff6bb5;
+            --lavender: #e1bee7;
+            --lavender-deep: #9c27b0;
+            --purple: #7b1fa2;
+            --white: #ffffff;
+            --gold: #ffd54f;
+            --gold-dark: #c8a415;
+            --mint: #b2dfdb;
+            --mint-deep: #4db6ac;
+            --teal: #80cbc4;
+            --text-dark: #3e2723;
+            --text-medium: #5d4037;
+            --text-light: #8d6e63;
+            --bg-light: #fffbfe;
+            --card-bg: rgba(255,255,255,0.85);
+            --shadow: 0 8px 32px rgba(156, 39, 176, 0.10);
+            --shadow-hover: 0 16px 48px rgba(156, 39, 176, 0.18);
+            --gradient-hero: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 30%, #ede7f6 60%, #e8eaf6 100%);
+            --gradient-accent: linear-gradient(135deg, #f48fb1 0%, #ce93d8 50%, #80cbc4 100%);
+            --gradient-gold: linear-gradient(135deg, #ffd54f 0%, #ffb74d 100%);
+        }
+
+        .dark {
+            --pink-light: #2d1b2e;
+            --pink: #4a2040;
+            --pink-deep: #ff6bb5;
+            --lavender: #3a1f5c;
+            --lavender-deep: #ce93d8;
+            --purple: #ea80fc;
+            --white: #1a1025;
+            --gold: #ffd54f;
+            --mint: #1b3330;
+            --mint-deep: #80cbc4;
+            --teal: #4db6ac;
+            --text-dark: #f5f0ff;
+            --text-medium: #e0d6eb;
+            --text-light: #b8a9c9;
+            --bg-light: #120b1a;
+            --card-bg: rgba(30, 15, 45, 0.85);
+            --shadow: 0 8px 32px rgba(0,0,0,0.3);
+            --shadow-hover: 0 16px 48px rgba(0,0,0,0.4);
+            --gradient-hero: linear-gradient(135deg, #1a0a20 0%, #2d1040 30%, #1a1040 60%, #0d0d2b 100%);
+        }
+
+        html { font-size: 16px; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-light);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            line-height: 1.6;
+            transition: background 0.5s ease, color 0.5s ease;
+        }
+
+        h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; }
+        .font-script { font-family: 'Dancing Script', cursive; }
+
+        /* ========== SCROLLBAR ========== */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--pink-light); }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(var(--pink-deep), var(--lavender-deep)); border-radius: 4px; }
+
+        /* ========== UTILITY ========== */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+        .section-padding { padding: 5rem 0; }
+        .text-gradient {
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .gold-gradient {
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* ========== ANIMATIONS ========== */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-15px) rotate(5deg); }
+            50% { transform: translateY(-5px) rotate(-3deg); }
+            75% { transform: translateY(-20px) rotate(3deg); }
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1) rotate(180deg); }
+        }
+        @keyframes petalFall {
+            0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 1; }
+            25% { transform: translateY(25vh) translateX(30px) rotate(90deg); opacity: 0.9; }
+            50% { transform: translateY(50vh) translateX(-20px) rotate(180deg); opacity: 0.7; }
+            75% { transform: translateY(75vh) translateX(40px) rotate(270deg); opacity: 0.5; }
+            100% { transform: translateY(105vh) translateX(-10px) rotate(360deg); opacity: 0; }
+        }
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(233, 30, 140, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(233, 30, 140, 0.6), 0 0 60px rgba(206, 147, 216, 0.3); }
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            10% { transform: scale(1.15); }
+            20% { transform: scale(1); }
+            30% { transform: scale(1.1); }
+            40% { transform: scale(1); }
+        }
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes confettiBurst {
+            0% { transform: scale(0) rotate(0deg); opacity: 1; }
+            50% { transform: scale(1.2) rotate(180deg); opacity: 0.8; }
+            100% { transform: scale(0) rotate(360deg); opacity: 0; }
+        }
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.95); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .animate-delay-1 { transition-delay: 0.15s; }
+        .animate-delay-2 { transition-delay: 0.3s; }
+        .animate-delay-3 { transition-delay: 0.45s; }
+        .animate-delay-4 { transition-delay: 0.6s; }
+
+        /* ========== NAVBAR ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(0px);
+        }
+        .navbar.scrolled {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 2px 20px rgba(156, 39, 176, 0.08);
+            padding: 0.6rem 0;
+        }
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--pink-deep);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .nav-logo svg { width: 32px; height: 32px; }
+        .nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+
+        .btn-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 2px solid var(--pink);
+            background: var(--card-bg);
+            color: var(--pink-deep);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+        .btn-icon:hover {
+            background: var(--pink-deep);
+            color: white;
+            transform: scale(1.1);
+            border-color: var(--pink-deep);
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: var(--gradient-hero);
+            overflow: hidden;
+        }
+        .hero-bg-pattern {
+            position: absolute;
+            inset: 0;
+            opacity: 0.06;
+            background-image: 
+                radial-gradient(circle at 20% 50%, var(--pink-deep) 1px, transparent 1px),
+                radial-gradient(circle at 80% 20%, var(--lavender-deep) 1px, transparent 1px),
+                radial-gradient(circle at 50% 80%, var(--mint-deep) 1px, transparent 1px);
+            background-size: 60px 60px, 80px 80px, 70px 70px;
+        }
+        .hero-orbs {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        .hero-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.4;
+            animation: float 8s ease-in-out infinite;
+        }
+        .hero-orb:nth-child(1) {
+            width: 400px; height: 400px;
+            background: var(--pink);
+            top: -10%; left: -5%;
+            animation-delay: 0s;
+        }
+        .hero-orb:nth-child(2) {
+            width: 350px; height: 350px;
+            background: var(--lavender);
+            top: 20%; right: -8%;
+            animation-delay: -2s;
+        }
+        .hero-orb:nth-child(3) {
+            width: 300px; height: 300px;
+            background: var(--mint);
+            bottom: -5%; left: 30%;
+            animation-delay: -4s;
+        }
+        .hero-orb:nth-child(4) {
+            width: 200px; height: 200px;
+            background: var(--gold);
+            top: 50%; right: 20%;
+            animation-delay: -6s;
+            opacity: 0.25;
+        }
+
+        .hero-content {
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            padding: 2rem 1.5rem;
+            max-width: 900px;
+        }
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--pink);
+            padding: 0.5rem 1.25rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--pink-deep);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            animation: fadeInDown 0.8s ease forwards;
+        }
+        .hero-badge .dot {
+            width: 8px; height: 8px;
+            background: var(--pink-deep);
+            border-radius: 50%;
+            animation: pulse-glow 2s ease infinite;
+        }
+        .hero-date {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            color: var(--pink-deep);
+            margin-bottom: 0.5rem;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+        .hero h1 {
+            font-size: clamp(2.2rem, 6vw, 4.2rem);
+            font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+        .hero h1 .highlight {
+            position: relative;
+            display: inline-block;
+        }
+        .hero h1 .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 30%;
+            background: linear-gradient(135deg, rgba(248,187,208,0.5), rgba(206,147,216,0.5));
+            z-index: -1;
+            border-radius: 4px;
+            transform: skewX(-5deg);
+        }
+        .hero-subtitle {
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            color: var(--text-medium);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            line-height: 1.7;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, var(--pink-deep), var(--lavender-deep));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease 0.8s both;
+            box-shadow: 0 8px 25px rgba(233, 30, 140, 0.3);
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-cta:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 12px 35px rgba(233, 30, 140, 0.45);
+        }
+        .hero-cta svg { transition: transform 0.3s; }
+        .hero-cta:hover svg { transform: translateY(3px); }
+
+        .hero-countdown {
+            margin-top: 2.5rem;
+            animation: fadeInUp 0.8s ease 1s both;
+        }
+        .countdown-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 0.75rem;
+        }
+        .countdown-boxes {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .countdown-box {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--pink);
+            border-radius: 16px;
+            padding: 0.75rem 1.25rem;
+            min-width: 72px;
+            text-align: center;
+        }
+        .countdown-box .number {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--pink-deep);
+            line-height: 1;
+        }
+        .countdown-box .label {
+            font-size: 0.7rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 0.25rem;
+        }
+        .happy-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, var(--pink-deep), var(--lavender-deep));
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            animation: pulse-glow 2s ease infinite, bounceIn 0.8s ease;
+        }
+
+        /* ========== PETALS ========== */
+        .petals-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            overflow: hidden;
+        }
+        .petal {
+            position: absolute;
+            top: -5vh;
+            opacity: 0;
+            animation: petalFall linear forwards;
+            pointer-events: none;
+        }
+        .petal svg { width: 100%; height: 100%; }
+
+        /* ========== SECTION HEADER ========== */
+        .section-header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+        .section-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.75rem;
+            display: inline-block;
+            animation: heartbeat 3s ease infinite;
+        }
+        .section-header h2 {
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+        .section-header p {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .section-divider {
+            width: 80px;
+            height: 3px;
+            background: var(--gradient-accent);
+            margin: 1rem auto 0;
+            border-radius: 2px;
+        }
+
+        /* ========== LEADERSHIP MESSAGE ========== */
+        .leadership-section {
+            background: var(--gradient-hero);
+            position: relative;
+        }
+        .leadership-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--pink);
+            border-radius: 24px;
+            padding: 3rem;
+            max-width: 850px;
+            margin: 0 auto;
+            position: relative;
+            box-shadow: var(--shadow);
+            transition: box-shadow 0.3s ease;
+        }
+        .leadership-card:hover {
+            box-shadow: var(--shadow-hover);
+        }
+        .leadership-card::before {
+            content: '"';
+            position: absolute;
+            top: -0.3rem;
+            left: 2rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 8rem;
+            color: var(--pink);
+            line-height: 1;
+            opacity: 0.5;
+        }
+        .leadership-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--pink-deep), var(--lavender-deep));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: white;
+            box-shadow: 0 8px 24px rgba(233, 30, 140, 0.25);
+        }
+        .leadership-quote {
+            font-size: 1.15rem;
+            line-height: 1.85;
+            color: var(--text-medium);
+            text-align: center;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+        .leadership-sign {
+            text-align: center;
+            font-weight: 600;
+            color: var(--pink-deep);
+            font-size: 1rem;
+        }
+        .leadership-sign span {
+            display: block;
+            font-weight: 400;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+        }
+
+        /* ========== QUOTES CAROUSEL ========== */
+        .quotes-section { background: var(--bg-light); }
+        .quotes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+        .quote-card {
+            background: var(--card-bg);
+            border: 1px solid var(--pink);
+            border-radius: 20px;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            cursor: default;
+        }
+        .quote-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-accent);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+            transform-origin: left;
+        }
+        .quote-card:hover::before { transform: scaleX(1); }
+        .quote-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        .quote-emoji {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+        }
+        .quote-text {
+            font-size: 1rem;
+            color: var(--text-medium);
+            line-height: 1.7;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+        .quote-author {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .quote-author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            color: white;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+        .quote-author-info .name {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+        .quote-author-info .dept {
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+        /* Confetti on hover */
+        .quote-card .confetti-dot {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            pointer-events: none;
+            opacity: 0;
+        }
+        .quote-card:hover .confetti-dot {
+            animation: confettiBurst 0.8s ease forwards;
+        }
+
+        /* ========== GALLERY ========== */
+        .gallery-section {
+            background: var(--gradient-hero);
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .gallery-card {
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            aspect-ratio: 4/3;
+            background: var(--card-bg);
+            border: 1px solid var(--pink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+        .gallery-card:hover {
+            transform: scale(1.03);
+            box-shadow: var(--shadow-hover);
+        }
+        .gallery-card .gallery-illustration {
+            font-size: 5rem;
+            transition: transform 0.5s ease;
+        }
+        .gallery-card:hover .gallery-illustration {
+            transform: scale(1.15) rotate(5deg);
+        }
+        .gallery-card .gallery-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1rem;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+            color: white;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .gallery-card:hover .gallery-label { opacity: 1; }
+
+        /* ========== FUN WISHES ========== */
+        .fun-section { background: var(--bg-light); position: relative; overflow: hidden; }
+        .fun-card {
+            background: var(--card-bg);
+            border: 1px solid var(--pink);
+            border-radius: 24px;
+            padding: 3rem 2rem;
+            max-width: 750px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            box-shadow: var(--shadow);
+        }
+        .fun-card .fun-emoji-row {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        .fun-card .fun-emoji-row span {
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+        .fun-card .fun-emoji-row span:nth-child(2) { animation-delay: -0.5s; }
+        .fun-card .fun-emoji-row span:nth-child(3) { animation-delay: -1s; }
+        .fun-card .fun-emoji-row span:nth-child(4) { animation-delay: -1.5s; }
+        .fun-card .fun-emoji-row span:nth-child(5) { animation-delay: -2s; }
+        .fun-text {
+            font-size: clamp(1.1rem, 3vw, 1.35rem);
+            line-height: 1.8;
+            color: var(--text-medium);
+            margin-bottom: 1rem;
+        }
+        .fun-text .bold-pink {
+            color: var(--pink-deep);
+            font-weight: 600;
+        }
+        .fun-subtext {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.4rem;
+            color: var(--lavender-deep);
+        }
+
+        /* ========== WISH FORM ========== */
+        .wish-section { background: var(--gradient-hero); }
+        .wish-form-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--pink);
+            border-radius: 24px;
+            padding: 3rem;
+            max-width: 650px;
+            margin: 0 auto;
+            box-shadow: var(--shadow);
+        }
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+        .form-input {
+            width: 100%;
+            padding: 0.85rem 1.25rem;
+            border: 2px solid var(--pink);
+            border-radius: 14px;
+            background: var(--bg-light);
+            color: var(--text-dark);
+            font-size: 1rem;
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+        .form-input:focus {
+            border-color: var(--pink-deep);
+            box-shadow: 0 0 0 4px rgba(233, 30, 140, 0.1);
+        }
+        .form-input::placeholder { color: var(--text-light); }
+        textarea.form-input { resize: vertical; min-height: 120px; }
+        .form-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--pink-deep), var(--lavender-deep));
+            color: white;
+            border: none;
+            border-radius: 14px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        .form-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(233, 30, 140, 0.35);
+        }
+        .form-btn:active { transform: translateY(0); }
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+        }
+        .form-success.show { display: block; animation: bounceIn 0.6s ease; }
+        .form-success .success-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .form-success .success-text {
+            font-size: 1.1rem;
+            color: var(--text-medium);
+        }
+
+        /* ========== WALL OF WISHES ========== */
+        .wishes-wall {
+            margin-top: 2.5rem;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .wishes-wall h3 {
+            text-align: center;
+            font-size: 1.3rem;
+            margin-bottom: 1.25rem;
+            color: var(--text-dark);
+        }
+        .wishes-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-height: 400px;
+            overflow-y: auto;
+            padding-right: 0.5rem;
+        }
+        .wish-item {
+            background: var(--card-bg);
+            border: 1px solid var(--pink);
+            border-radius: 16px;
+            padding: 1.25rem;
+            animation: fadeInUp 0.5s ease;
+        }
+        .wish-item .wish-content {
+            font-size: 0.95rem;
+            color: var(--text-medium);
+            line-height: 1.6;
+            margin-bottom: 0.5rem;
+        }
+        .wish-item .wish-meta {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .wishes-loading {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+        }
+        .wishes-loading .spinner {
+            display: inline-block;
+            width: 32px;
+            height: 32px;
+            border: 3px solid var(--pink);
+            border-top-color: var(--pink-deep);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin-bottom: 0.75rem;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .wishes-empty {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        .firebase-notice {
+            background: rgba(233,30,140,0.07);
+            border: 1px dashed var(--pink-deep);
+            border-radius: 12px;
+            padding: 1rem 1.25rem;
+            margin-bottom: 1.25rem;
+            font-size: 0.85rem;
+            color: var(--pink-deep);
+            display: none;
+        }
+        .firebase-notice.show { display: block; }
+        .form-btn:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background: linear-gradient(135deg, #1a0a20 0%, #2d1040 50%, #1a1040 100%);
+            color: white;
+            padding: 3rem 0 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .footer::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 0%, rgba(233, 30, 140, 0.15), transparent 70%);
+        }
+        .footer-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+        .footer-logo .vib-badge {
+            background: linear-gradient(135deg, #0066b3, #00a650);
+            padding: 0.3rem 0.8rem;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+        .footer-message {
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.8);
+            max-width: 600px;
+            margin: 0 auto 1.5rem;
+            line-height: 1.7;
+        }
+        .footer-share {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.65rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-decoration: none;
+            color: white;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+        }
+        .share-btn:hover { transform: translateY(-2px); }
+        .share-btn.facebook { background: #1877f2; }
+        .share-btn.facebook:hover { box-shadow: 0 6px 20px rgba(24,119,242,0.4); }
+        .share-btn.zalo { background: #0068ff; }
+        .share-btn.zalo:hover { box-shadow: 0 6px 20px rgba(0,104,255,0.4); }
+        .share-btn.copy-link { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.2); }
+        .share-btn.copy-link:hover { background: rgba(255,255,255,0.25); }
+
+        .footer-divider {
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            margin: 1.5rem auto;
+        }
+        .footer-copy {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+        }
+        .footer-copy .heart { color: #f48fb1; }
+
+        /* ========== MUSIC TOGGLE ========== */
+        .music-toggle {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            z-index: 999;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--pink-deep), var(--lavender-deep));
+            border: none;
+            color: white;
+            font-size: 1.3rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(233, 30, 140, 0.3);
+            transition: all 0.3s ease;
+        }
+        .music-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(233, 30, 140, 0.5);
+        }
+        .music-toggle.playing {
+            animation: pulse-glow 2s ease infinite;
+        }
+        .music-bars {
+            display: flex;
+            align-items: flex-end;
+            gap: 2px;
+            height: 18px;
+        }
+        .music-bars .bar {
+            width: 3px;
+            background: white;
+            border-radius: 2px;
+            transition: height 0.3s ease;
+        }
+        .music-toggle.playing .bar { animation: musicBar 0.8s ease infinite; }
+        .music-toggle.playing .bar:nth-child(1) { animation-delay: 0s; }
+        .music-toggle.playing .bar:nth-child(2) { animation-delay: 0.15s; }
+        .music-toggle.playing .bar:nth-child(3) { animation-delay: 0.3s; }
+        .music-toggle.playing .bar:nth-child(4) { animation-delay: 0.1s; }
+        @keyframes musicBar {
+            0%, 100% { height: 4px; }
+            50% { height: 16px; }
+        }
+        .music-toggle:not(.playing) .bar { height: 4px; }
+
+        /* ========== SCROLL TO TOP ========== */
+        .scroll-top {
+            position: fixed;
+            bottom: 1.5rem;
+            left: 1.5rem;
+            z-index: 999;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--card-bg);
+            border: 2px solid var(--pink);
+            color: var(--pink-deep);
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+            pointer-events: none;
+        }
+        .scroll-top.visible {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: all;
+        }
+        .scroll-top:hover {
+            background: var(--pink-deep);
+            color: white;
+            border-color: var(--pink-deep);
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            .section-padding { padding: 3.5rem 0; }
+            .leadership-card { padding: 2rem 1.5rem; }
+            .leadership-card::before { font-size: 5rem; left: 1rem; }
+            .quotes-grid { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+            .wish-form-card { padding: 2rem 1.5rem; }
+            .countdown-boxes { gap: 0.5rem; }
+            .countdown-box { min-width: 60px; padding: 0.5rem 0.75rem; }
+            .countdown-box .number { font-size: 1.4rem; }
+            .fun-card { padding: 2rem 1.5rem; }
+            .footer-share { flex-direction: column; align-items: center; }
+            .hero-orb:nth-child(1) { width: 250px; height: 250px; }
+            .hero-orb:nth-child(2) { width: 200px; height: 200px; }
+            .hero-orb:nth-child(3) { width: 180px; height: 180px; }
+            .hero-orb:nth-child(4) { display: none; }
+        }
+        @media (max-width: 480px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .nav-logo { font-size: 1rem; }
+            .nav-logo span.full-name { display: none; }
+        }
+
+        /* ========== SPARKLE PARTICLES ========== */
+        .sparkle-container {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .sparkle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: var(--gold);
+            border-radius: 50%;
+            animation: sparkle 3s ease infinite;
+        }
+
+        /* ========== TOAST ========== */
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--card-bg);
+            border: 1px solid var(--pink);
+            color: var(--text-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            z-index: 10000;
+            opacity: 0;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+        }
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- ====== FALLING PETALS ====== -->
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <!-- ====== NAVBAR ====== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">
+                <svg viewBox="0 0 32 32" fill="none">
+                    <circle cx="16" cy="16" r="15" fill="url(#logoGrad)"/>
+                    <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" fill="white" font-family="Arial" font-weight="700" font-size="10">VIB</text>
+                    <defs><linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#0066b3"/><stop offset="1" stop-color="#00a650"/></linearGradient></defs>
+                </svg>
+                <span class="full-name">VIB</span> <span style="color:var(--text-light); font-weight:400; font-size:0.85rem;">| 8/3</span>
+            </a>
+            <div class="nav-actions">
+                <button class="btn-icon" id="darkModeToggle" title="Chế độ tối/sáng" aria-label="Toggle dark mode">
+                    <span id="darkModeIcon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== HERO SECTION ====== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-orbs">
+            <div class="hero-orb"></div>
+            <div class="hero-orb"></div>
+            <div class="hero-orb"></div>
+            <div class="hero-orb"></div>
+        </div>
+        <div class="sparkle-container" id="heroSparkles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                Vietnam International Bank
+            </div>
+            <p class="hero-date">Ngày 8 tháng 3 năm 2026</p>
+            <h1>
+                Chúc Mừng <span class="highlight text-gradient">Ngày 8/3</span><br>
+                Ngày Quốc tế Phụ nữ!
+            </h1>
+            <p class="hero-subtitle">
+                Cảm ơn những người phụ nữ tuyệt vời đã làm nên sức sống và thành công của 
+                <strong style="color: var(--pink-deep);">VIB – Vietnam International Bank</strong>! 💐
+            </p>
+            <a href="#leadership" class="hero-cta">
+                Xem lời chúc từ Ban Lãnh đạo
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+            </a>
+            <div class="hero-countdown" id="countdownContainer"></div>
+        </div>
+    </section>
+
+    <!-- ====== LEADERSHIP MESSAGE ====== -->
+    <section class="leadership-section section-padding" id="leadership">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-icon">💌</div>
+                <h2 class="text-gradient">Lời chúc từ Ban Lãnh đạo</h2>
+                <p>Gửi đến những người phụ nữ tuyệt vời nhất của VIB</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="leadership-card animate-on-scroll animate-delay-1">
+                <div class="leadership-avatar">🏦</div>
+                <p class="leadership-quote">
+                    "Các chị em thân mến,<br><br>
+                    Trong ngày đặc biệt hôm nay, thay mặt toàn thể Ban Lãnh đạo và các anh em tại VIB, chúng tôi xin gửi lời tri ân sâu sắc đến những người phụ nữ tài năng, dịu dàng và mạnh mẽ – những con người đã và đang góp phần tạo nên giá trị và thành công của VIB mỗi ngày.<br><br>
+                    Chúc các bạn luôn xinh đẹp, hạnh phúc, thành công và tỏa sáng trong công việc cũng như cuộc sống! Chúc các bạn luôn tự tin, bản lĩnh và luôn được yêu thương trọn vẹn! 🌸"
+                </p>
+                <div class="leadership-sign">
+                    Ban Lãnh đạo VIB
+                    <span>Vietnam International Bank</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== COLLEAGUE QUOTES ====== -->
+    <section class="quotes-section section-padding" id="quotes">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-icon">�</div>
+                <h2 class="text-gradient">Lời chúc yêu thương từ 14 anh em</h2>
+                <p>Gửi đến các chị em xinh đẹp tuyệt vời của team mình! 🌷</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="quotes-grid">
+
+                <!-- 1. Dat Luong Cong -->
+                <div class="quote-card animate-on-scroll animate-delay-1">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#f48fb1;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#ffd54f;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#80cbc4;"></div>
+                    <div class="quote-emoji">🌸</div>
+                    <p class="quote-text">"Cảm ơn các chị em đã giúp team lúc nào cũng có deadline nhưng vẫn đủ chill để cười! Chúc 8/3 xinh như ảnh chụp sáng sớm – không cần filter vẫn lung linh! 😄✨"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #f48fb1, #e91e8c);">Đ</div>
+                        <div class="quote-author-info">
+                            <div class="name">Dat Luong Cong</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Hoang To Buu -->
+                <div class="quote-card animate-on-scroll animate-delay-2">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#ce93d8;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#f48fb1;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#ffd54f;"></div>
+                    <div class="quote-emoji">✨</div>
+                    <p class="quote-text">"Các chị em không chỉ làm việc giỏi mà còn mang cả bầu trời năng lượng tích cực vào công ty mỗi ngày. Chúc 8/3 hạnh phúc trọn vẹn và mãi là nguồn sáng của team! 💐"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #ce93d8, #9c27b0);">H</div>
+                        <div class="quote-author-info">
+                            <div class="name">Hoang To Buu</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Khoa Tran Dang -->
+                <div class="quote-card animate-on-scroll animate-delay-3">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#80cbc4;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#f48fb1;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#ce93d8;"></div>
+                    <div class="quote-emoji">🎉</div>
+                    <p class="quote-text">"Hôm nay 8/3: các chị em được ăn thoải mái không lo béo, mua sắm không cần giải thích, và deadline tự động... lùi 1 ngày (mình bảo sếp rồi)! Chúc ngày vui! 😂🌷"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #80cbc4, #00897b);">K</div>
+                        <div class="quote-author-info">
+                            <div class="name">Khoa Tran Dang</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Long Nguyen Hoang -->
+                <div class="quote-card animate-on-scroll animate-delay-4">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#ffd54f;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#80cbc4;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#f48fb1;"></div>
+                    <div class="quote-emoji">👑</div>
+                    <p class="quote-text">"Ngưỡng mộ các chị em – họp sáng vẫn tươi, báo cáo chiều vẫn chuẩn, cuối ngày vẫn xinh hơn lúc mới đến. Siêu năng lực này khoa học vẫn chưa giải thích được! Chúc 8/3 rực rỡ! ✨"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #ffd54f, #ff9800);">L</div>
+                        <div class="quote-author-info">
+                            <div class="name">Long Nguyen Hoang</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. My Vo Thanh Duy -->
+                <div class="quote-card animate-on-scroll animate-delay-1">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#f48fb1;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#ce93d8;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#ffd54f;"></div>
+                    <div class="quote-emoji">💐</div>
+                    <p class="quote-text">"Cảm ơn chị em vì sự tỉ mỉ và chu đáo – nhờ các bạn mà team mình mới không bị 'toang' mỗi lần gấp deadline. Chúc 8/3 xinh đẹp, vui vẻ và được yêu thương hết mực! 💖"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #f48fb1, #ab47bc);">M</div>
+                        <div class="quote-author-info">
+                            <div class="name">My Vo Thanh Duy</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Nam Duong Nhat -->
+                <div class="quote-card animate-on-scroll animate-delay-2">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#80cbc4;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#ffd54f;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#f48fb1;"></div>
+                    <div class="quote-emoji">🦸‍♀️</div>
+                    <p class="quote-text">"Chị em team mình: đi làm như CEO, về nhà như siêu nhân, cuối tuần như influencer. Đa zi năng tuyệt vời! Chúc 8/3 bình an, hạnh phúc và mọi điều ước thành hiện thực! 🌸"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #80deea, #0097a7);">N</div>
+                        <div class="quote-author-info">
+                            <div class="name">Nam Duong Nhat</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Nghia Huynh Trong -->
+                <div class="quote-card animate-on-scroll animate-delay-3">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#ce93d8;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#80cbc4;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#ffd54f;"></div>
+                    <div class="quote-emoji">😊</div>
+                    <p class="quote-text">"Cảm ơn các bạn nữ tuyệt vời đã làm không khí văn phòng lúc nào cũng ấm áp và vui vẻ. Không có chị em, team mình chắc chỉ còn tiếng gõ phím buồn hiu! Chúc 8/3 tươi sáng! 🌷"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #a5d6a7, #2e7d32);">N</div>
+                        <div class="quote-author-info">
+                            <div class="name">Nghia Huynh Trong</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Nha Tran Nguyen -->
+                <div class="quote-card animate-on-scroll animate-delay-4">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#f48fb1;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#ce93d8;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#80cbc4;"></div>
+                    <div class="quote-emoji">💡</div>
+                    <p class="quote-text">"Sáng tạo như không có giới hạn, nhiệt huyết như pin không bao giờ hết – đó là các chị em VIB mình! Chúc 8/3 các bạn được nạp đầy yêu thương và niềm vui bất tận! ✨💝"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #ef9a9a, #c62828);">N</div>
+                        <div class="quote-author-info">
+                            <div class="name">Nha Tran Nguyen</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. Nhan Nguyen Huu -->
+                <div class="quote-card animate-on-scroll animate-delay-1">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#ffd54f;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#f48fb1;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#ce93d8;"></div>
+                    <div class="quote-emoji">🌺</div>
+                    <p class="quote-text">"Mình biết mình hay 'anh ơi em bị lỗi rồi' nhưng chị em vẫn kiên nhẫn hướng dẫn – cảm ơn ghê lắm nha! Chúc 8/3 xinh đẹp, vui vẻ và cuộc sống bug-free mãi mãi! 🌸😄"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #ffcc80, #e65100);">N</div>
+                        <div class="quote-author-info">
+                            <div class="name">Nhan Nguyen Huu</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. Sang Tran Minh -->
+                <div class="quote-card animate-on-scroll animate-delay-2">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#80cbc4;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#ffd54f;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#f48fb1;"></div>
+                    <div class="quote-emoji">🌅</div>
+                    <p class="quote-text">"Mỗi sáng thấy chị em đến là team mình biết hôm nay sẽ là một ngày tốt lành. Cảm ơn vì nguồn năng lượng xịn mịn đó nha! Chúc 8/3 rạng rỡ như ánh bình minh! 💛✨"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #90caf9, #1565c0);">S</div>
+                        <div class="quote-author-info">
+                            <div class="name">Sang Tran Minh</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11. Tan Au Nguyen -->
+                <div class="quote-card animate-on-scroll animate-delay-3">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#ce93d8;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#80cbc4;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#ffd54f;"></div>
+                    <div class="quote-emoji">🏆</div>
+                    <p class="quote-text">"Deadline ập đến ai cũng cuống, nhưng chị em team mình vẫn calm, vẫn xinh, vẫn deliver đúng hạn. Khoa học đến nay vẫn chưa giải thích được điều kỳ diệu này! Chúc 8/3 thật vui! 😂🌺"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #f48fb1, #f06292);">T</div>
+                        <div class="quote-author-info">
+                            <div class="name">Tan Au Nguyen</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12. Thai Bui Minh -->
+                <div class="quote-card animate-on-scroll animate-delay-4">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#f48fb1;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#ffd54f;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#ce93d8;"></div>
+                    <div class="quote-emoji">💖</div>
+                    <p class="quote-text">"Có những ngày team mình mệt mỏi, nhưng nhờ nụ cười và sự động viên của chị em mà lại có thêm sức để đi tiếp. Cảm ơn các bạn thật nhiều! Chúc 8/3 hạnh phúc mãi mãi! 🌸"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #b39ddb, #512da8);">T</div>
+                        <div class="quote-author-info">
+                            <div class="name">Thai Bui Minh</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 13. Tien Dang Quang -->
+                <div class="quote-card animate-on-scroll animate-delay-1">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#80cbc4;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#f48fb1;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#ffd54f;"></div>
+                    <div class="quote-emoji">💎</div>
+                    <p class="quote-text">"Ngân hàng có vàng, có bạc – nhưng tài sản quý giá nhất của VIB chính là các chị em tuyệt vời! Chúc 8/3 các bạn luôn tỏa sáng và được trân trọng thật xứng đáng! ✨💐"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #80cbc4, #004d40);">T</div>
+                        <div class="quote-author-info">
+                            <div class="name">Tien Dang Quang</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 14. Tri Nguyen Minh -->
+                <div class="quote-card animate-on-scroll animate-delay-2">
+                    <div class="confetti-dot" style="top:10%;left:20%;background:#ffd54f;"></div>
+                    <div class="confetti-dot" style="top:15%;right:20%;background:#ce93d8;"></div>
+                    <div class="confetti-dot" style="bottom:20%;left:30%;background:#80cbc4;"></div>
+                    <div class="quote-emoji">🎀</div>
+                    <p class="quote-text">"Chúc chị em 8/3: inbox trống, lương tăng, tóc đẹp, da đẹp, và sếp không nhắn tin sau 6 giờ chiều! Mọi điều tốt đẹp nhất đều xứng đáng đến với các bạn! 😄🌷👑"</p>
+                    <div class="quote-author">
+                        <div class="quote-author-avatar" style="background: linear-gradient(135deg, #ffd54f, #f9a825);">T</div>
+                        <div class="quote-author-info">
+                            <div class="name">Tri Nguyen Minh</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== GALLERY ====== -->
+    <section class="gallery-section section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-icon">🖼️</div>
+                <h2 class="text-gradient">Khoảnh khắc & Cảm hứng</h2>
+                <p>Những hình ảnh tươi đẹp dành tặng chị em VIB</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-card animate-on-scroll animate-delay-1" style="background: linear-gradient(135deg, #fce4ec, #f8bbd0);">
+                    <div class="gallery-illustration">🌷</div>
+                    <div class="gallery-label">Hoa Tulip – Tình yêu hoàn hảo</div>
+                </div>
+                <div class="gallery-card animate-on-scroll animate-delay-2" style="background: linear-gradient(135deg, #f3e5f5, #e1bee7);">
+                    <div class="gallery-illustration">🌸</div>
+                    <div class="gallery-label">Hoa Anh Đào – Vẻ đẹp dịu dàng</div>
+                </div>
+                <div class="gallery-card animate-on-scroll animate-delay-3" style="background: linear-gradient(135deg, #fff8e1, #ffecb3);">
+                    <div class="gallery-illustration">🌻</div>
+                    <div class="gallery-label">Hoa Hướng Dương – Tỏa sáng mỗi ngày</div>
+                </div>
+                <div class="gallery-card animate-on-scroll animate-delay-1" style="background: linear-gradient(135deg, #e8eaf6, #c5cae9);">
+                    <div class="gallery-illustration">💐</div>
+                    <div class="gallery-label">Bouquet – Gửi trọn yêu thương</div>
+                </div>
+                <div class="gallery-card animate-on-scroll animate-delay-2" style="background: linear-gradient(135deg, #e0f2f1, #b2dfdb);">
+                    <div class="gallery-illustration">🌺</div>
+                    <div class="gallery-label">Hoa Dâm Bụt – Quyến rũ & Thanh lịch</div>
+                </div>
+                <div class="gallery-card animate-on-scroll animate-delay-3" style="background: linear-gradient(135deg, #fce4ec, #f8bbd0);">
+                    <div class="gallery-illustration">🌹</div>
+                    <div class="gallery-label">Hoa Hồng – Tình yêu & Sự trân trọng</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FUN WISHES ====== -->
+    <section class="fun-section section-padding" id="fun">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-icon">🎀</div>
+                <h2 class="text-gradient">Góc vui vẻ 8/3</h2>
+                <p>Gửi chị em VIB những lời chúc yêu thương nhất!</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="fun-card animate-on-scroll animate-delay-1">
+                <div class="fun-emoji-row">
+                    <span>✨</span>
+                    <span>👑</span>
+                    <span>💖</span>
+                    <span>🌸</span>
+                    <span>💎</span>
+                </div>
+                <p class="fun-text">
+                    8/3 vui vẻ nha chị em VIB! 🎉<br><br>
+                    Đi làm vẫn <span class="bold-pink">xinh</span>, 
+                    tăng ca vẫn <span class="bold-pink">xinh</span>, 
+                    nghỉ phép cũng vẫn <span class="bold-pink">xinh lung linh</span>! ✨<br><br>
+                    Họp hành vẫn <span class="bold-pink">slay</span>, 
+                    deadline vẫn <span class="bold-pink">chill</span>,
+                    KPI đạt hết vì chị em <span class="bold-pink">quá là giỏi</span>! 💪<br><br>
+                    Chúc chị em luôn xinh đẹp như app có filter, 
+                    nhưng <span class="bold-pink">tự tin gấp triệu lần</span> khi tắt filter nhé! 😘
+                </p>
+                <div class="fun-subtext">– Anh em VIB, thương lắm! 💕</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== WISH FORM ====== -->
+    <section class="wish-section section-padding" id="wishform">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-icon">💝</div>
+                <h2 class="text-gradient">Gửi lời chúc của bạn</h2>
+                <p>Viết lời chúc ẩn danh gửi đến chị em VIB nhé!</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="wish-form-card animate-on-scroll animate-delay-1">
+                <div class="firebase-notice" id="firebaseNotice">
+                    ⚠️ <strong>Chưa cấu hình Firebase.</strong> Vui lòng điền <code>firebaseConfig</code> trong file JS để lưu lời chúc online.
+                </div>
+                <form id="wishForm">
+                    <div class="form-group">
+                        <label for="wishName">👤 Tên của bạn (không bắt buộc)</label>
+                        <input type="text" id="wishName" class="form-input" placeholder="Ẩn danh hoặc nhập tên bạn...">
+                    </div>
+                    <div class="form-group">
+                        <label for="wishDept">🏢 Phòng ban</label>
+                        <input type="text" id="wishDept" class="form-input" placeholder="VD: Phòng Kinh doanh, Marketing...">
+                    </div>
+                    <div class="form-group">
+                        <label for="wishMessage">💌 Lời chúc của bạn *</label>
+                        <textarea id="wishMessage" class="form-input" placeholder="Viết lời chúc yêu thương tại đây..." required></textarea>
+                    </div>
+                    <button type="submit" class="form-btn">
+                        <span>Gửi lời chúc</span> 💌
+                    </button>
+                </form>
+                <div class="form-success" id="formSuccess">
+                    <div class="success-icon">🎉💖</div>
+                    <p class="success-text">
+                        <strong>Cảm ơn bạn!</strong><br>
+                        Lời chúc của bạn đã được ghi nhận 💕<br>
+                        Chị em VIB sẽ rất vui khi đọc được!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Wall of Wishes -->
+            <div class="wishes-wall animate-on-scroll animate-delay-2" id="wishesWall">
+                <h3>🌸 Bảng lời chúc yêu thương</h3>
+                <div id="wishesLoading" class="wishes-loading">
+                    <div class="spinner"></div>
+                    <p>Đang tải lời chúc... 🌸</p>
+                </div>
+                <div class="wishes-list" id="wishesList"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="vib-badge">VIB</span>
+                    Vietnam International Bank
+                </div>
+                <p class="footer-message">
+                    🌸 Từ toàn thể anh em <strong>VIB – Vietnam International Bank</strong> –<br>
+                    Chúc chị em luôn rạng rỡ và hạnh phúc! 🌸
+                </p>
+                <div class="footer-share">
+                    <button class="share-btn facebook" onclick="shareOnFacebook()">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        Chia sẻ Facebook
+                    </button>
+                    <button class="share-btn zalo" onclick="shareOnZalo()">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16c-.18-.168-.408-.264-.66-.264H7.08c-.252 0-.48.096-.66.264-.168.18-.264.408-.264.66v6.36c0 .252.096.48.264.66.18.168.408.264.66.264h4.14l2.34 2.34c.12.12.276.18.444.18.096 0 .192-.024.276-.072.252-.12.408-.372.408-.648V16.1h2.22c.252 0 .48-.096.66-.264.168-.18.264-.408.264-.66V8.82c0-.252-.096-.48-.264-.66z"/></svg>
+                        Chia sẻ Zalo
+                    </button>
+                    <button class="share-btn copy-link" onclick="copyLink()">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                        Sao chép Link
+                    </button>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copy">
+                    © 2026 VIB – Vietnam International Bank. Made with <span class="heart">♥</span> for our amazing women.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ====== MUSIC TOGGLE ====== -->
+    <button class="music-toggle" id="musicToggle" title="Bật/Tắt nhạc nền" aria-label="Toggle music">
+        <div class="music-bars">
+            <div class="bar" style="height:4px;"></div>
+            <div class="bar" style="height:4px;"></div>
+            <div class="bar" style="height:4px;"></div>
+            <div class="bar" style="height:4px;"></div>
+        </div>
+    </button>
+
+    <!-- ====== SCROLL TO TOP ====== -->
+    <button class="scroll-top" id="scrollTop" title="Lên đầu trang" aria-label="Scroll to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+
+    <!-- ====== TOAST ====== -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ====== AUDIO (royalty-free gentle piano loop) ====== -->
+    <audio id="bgMusic" loop preload="none">
+        <source src="https://cdn.pixabay.com/download/audio/2022/02/22/audio_d1718ab41b.mp3?filename=beautiful-dream-150498.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ====== FIREBASE SDK (compat v9) ====== -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+    <!-- ====== FIREBASE INIT ====== -->
+    <!-- 🔧 TODO: Thay thế các giá trị bên dưới bằng config thật từ Firebase Console -->
+    <script>
+    const firebaseConfig = {
+        apiKey: "AIzaSyA0z5Gv_qrX0QKeLOsabiQEuWqVcpjgxVw",
+        authDomain: "vib-83-2026.firebaseapp.com",
+        projectId: "vib-83-2026",
+        storageBucket: "vib-83-2026.firebasestorage.app",
+        messagingSenderId: "740051553170",
+        appId: "1:740051553170:web:1f67189cf255cb8b6c4f4b"
+        };
+
+    const IS_FIREBASE_CONFIGURED = firebaseConfig.apiKey !== 'YOUR_API_KEY';
+
+    if (IS_FIREBASE_CONFIGURED) {
+        firebase.initializeApp(firebaseConfig);
+    }
+    </script>
+
+    <script>
+    /* ===================================
+       MAIN JAVASCRIPT
+    =================================== */
+    document.addEventListener('DOMContentLoaded', () => {
+
+        // ========== DARK MODE ==========
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const darkModeIcon = document.getElementById('darkModeIcon');
+        const html = document.documentElement;
+
+        function setDarkMode(isDark) {
+            html.classList.toggle('dark', isDark);
+            darkModeIcon.textContent = isDark ? '☀️' : '🌙';
+            localStorage.setItem('vib83-dark', isDark);
+        }
+
+        // Check saved preference
+        const savedDark = localStorage.getItem('vib83-dark');
+        if (savedDark === 'true') setDarkMode(true);
+
+        darkModeToggle.addEventListener('click', () => {
+            setDarkMode(!html.classList.contains('dark'));
+        });
+
+        // ========== NAVBAR SCROLL ==========
+        const navbar = document.getElementById('navbar');
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+            navbar.classList.toggle('scrolled', scrollY > 80);
+            scrollTopBtn.classList.toggle('visible', scrollY > 600);
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ========== COUNTDOWN ==========
+        const countdownContainer = document.getElementById('countdownContainer');
+        const targetDate = new Date('2026-03-08T00:00:00+07:00');
+
+        function updateCountdown() {
+            const now = new Date();
+            const diff = targetDate - now;
+
+            if (diff <= 0) {
+                countdownContainer.innerHTML = `
+                    <div class="happy-badge">
+                        🎉 Happy Women's Day 2026! 🌸
+                    </div>
+                `;
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            countdownContainer.innerHTML = `
+                <p class="countdown-label">⏳ Đếm ngược đến ngày 8/3</p>
+                <div class="countdown-boxes">
+                    <div class="countdown-box">
+                        <div class="number">${days}</div>
+                        <div class="label">Ngày</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="number">${String(hours).padStart(2, '0')}</div>
+                        <div class="label">Giờ</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="number">${String(minutes).padStart(2, '0')}</div>
+                        <div class="label">Phút</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="number">${String(seconds).padStart(2, '0')}</div>
+                        <div class="label">Giây</div>
+                    </div>
+                </div>
+            `;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // ========== FALLING PETALS ==========
+        const petalsContainer = document.getElementById('petalsContainer');
+        const petalColors = ['#f48fb1', '#f8bbd0', '#ce93d8', '#e1bee7', '#ffcdd2', '#ffd54f', '#80cbc4'];
+        const petalShapes = [
+            // Rose petal
+            `<svg viewBox="0 0 20 20"><ellipse cx="10" cy="12" rx="6" ry="8" fill="currentColor" opacity="0.7" transform="rotate(-15 10 12)"/></svg>`,
+            // Heart
+            `<svg viewBox="0 0 20 20"><path d="M10 18s-7-5.4-7-10c0-2.8 2.2-5 5-5 1.5 0 2.9.7 3.8 1.8L10 6.5l-1.8-1.7C9.1 3.7 10.5 3 12 3c2.8 0 5 2.2 5 5 0 4.6-7 10-7 10z" fill="currentColor" opacity="0.6"/></svg>`,
+            // Star
+            `<svg viewBox="0 0 20 20"><polygon points="10,1 12.5,7.5 19,8 14,12.5 15.5,19 10,15.5 4.5,19 6,12.5 1,8 7.5,7.5" fill="currentColor" opacity="0.5"/></svg>`,
+            // Circle dot
+            `<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="5" fill="currentColor" opacity="0.6"/></svg>`,
+        ];
+
+        function createPetal() {
+            const petal = document.createElement('div');
+            petal.classList.add('petal');
+            const size = Math.random() * 16 + 8;
+            petal.style.width = size + 'px';
+            petal.style.height = size + 'px';
+            petal.style.left = Math.random() * 100 + '%';
+            petal.style.color = petalColors[Math.floor(Math.random() * petalColors.length)];
+            petal.innerHTML = petalShapes[Math.floor(Math.random() * petalShapes.length)];
+            const duration = Math.random() * 6 + 6;
+            petal.style.animationDuration = duration + 's';
+            petal.style.animationDelay = Math.random() * 2 + 's';
+            petalsContainer.appendChild(petal);
+            setTimeout(() => petal.remove(), (duration + 3) * 1000);
+        }
+
+        // Create petals periodically
+        setInterval(createPetal, 500);
+        // Initial burst
+        for (let i = 0; i < 8; i++) setTimeout(createPetal, i * 200);
+
+        // ========== HERO SPARKLES ==========
+        const heroSparkles = document.getElementById('heroSparkles');
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = Math.random() * 3 + 's';
+            sparkle.style.animationDuration = (Math.random() * 2 + 2) + 's';
+            const colors = ['#ffd54f', '#f48fb1', '#ce93d8', '#80cbc4', '#fff'];
+            sparkle.style.background = colors[Math.floor(Math.random() * colors.length)];
+            heroSparkles.appendChild(sparkle);
+        }
+        for (let i = 0; i < 30; i++) createSparkle();
+
+        // ========== SCROLL ANIMATIONS ==========
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // ========== MUSIC ==========
+        const musicToggle = document.getElementById('musicToggle');
+        const bgMusic = document.getElementById('bgMusic');
+        let isPlaying = false;
+
+        musicToggle.addEventListener('click', () => {
+            if (isPlaying) {
+                bgMusic.pause();
+                musicToggle.classList.remove('playing');
+            } else {
+                bgMusic.volume = 0.3;
+                bgMusic.play().catch(() => {
+                    showToast('🎵 Trình duyệt chặn tự động phát nhạc. Hãy thử lại!');
+                });
+                musicToggle.classList.add('playing');
+            }
+            isPlaying = !isPlaying;
+        });
+
+        // ========== WISH FORM ==========
+        const wishForm = document.getElementById('wishForm');
+        const formSuccess = document.getElementById('formSuccess');
+        const wishesList = document.getElementById('wishesList');
+        const wishesLoading = document.getElementById('wishesLoading');
+        const firebaseNotice = document.getElementById('firebaseNotice');
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function formatTimestamp(ts) {
+            if (!ts) return '';
+            const date = ts.toDate ? ts.toDate() : new Date(ts);
+            return date.toLocaleString('vi-VN', {
+                day: '2-digit', month: '2-digit',
+                hour: '2-digit', minute: '2-digit'
+            });
+        }
+
+        function renderWishItem(data) {
+            return `
+                <div class="wish-item">
+                    <p class="wish-content">"${escapeHtml(data.message)}"</p>
+                    <div class="wish-meta">
+                        <span>💝</span>
+                        <span>${escapeHtml(data.name || 'Ẩn danh')}${data.dept ? ' – ' + escapeHtml(data.dept) : ''}</span>
+                        ${data.timestamp ? '<span>• ' + formatTimestamp(data.timestamp) + '</span>' : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        // ---- FIREBASE MODE ----
+        if (IS_FIREBASE_CONFIGURED) {
+            const db = firebase.firestore();
+            const wishesRef = db.collection('wishes');
+
+            // Realtime listener – newest first, max 100
+            wishesRef.orderBy('timestamp', 'desc').limit(100)
+                .onSnapshot(
+                    (snapshot) => {
+                        wishesLoading.style.display = 'none';
+                        if (snapshot.empty) {
+                            wishesList.innerHTML = '<p class="wishes-empty">Hãy là người đầu tiên gửi lời chúc! 🌸</p>';
+                            return;
+                        }
+                        wishesList.innerHTML = snapshot.docs
+                            .map(doc => renderWishItem(doc.data()))
+                            .join('');
+                    },
+                    (err) => {
+                        console.error('Firestore read error:', err);
+                        wishesLoading.style.display = 'none';
+                        wishesList.innerHTML = '<p class="wishes-empty">⚠️ Không thể tải lời chúc. Thử lại sau nhé!</p>';
+                    }
+                );
+
+            // Submit handler – Firestore addDoc
+            wishForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const name    = document.getElementById('wishName').value.trim();
+                const dept    = document.getElementById('wishDept').value.trim();
+                const message = document.getElementById('wishMessage').value.trim();
+                const btn     = wishForm.querySelector('.form-btn');
+
+                if (!message) return;
+
+                btn.disabled = true;
+                btn.innerHTML = '<span>Đang gửi...</span> ⏳';
+
+                try {
+                    await wishesRef.add({
+                        name:      name || 'Ẩn danh',
+                        dept:      dept || '',
+                        message,
+                        timestamp: firebase.firestore.FieldValue.serverTimestamp()
+                    });
+
+                    wishForm.style.display = 'none';
+                    formSuccess.classList.add('show');
+                    burstConfetti();
+                    showToast('💌 Lời chúc đã được gửi thành công!');
+
+                    setTimeout(() => {
+                        wishForm.reset();
+                        wishForm.style.display = 'block';
+                        formSuccess.classList.remove('show');
+                        btn.disabled = false;
+                        btn.innerHTML = '<span>Gửi lời chúc</span> 💌';
+                    }, 4000);
+
+                } catch (err) {
+                    console.error('Firestore write error:', err);
+                    showToast('❌ Gửi thất bại! Vui lòng thử lại.');
+                    btn.disabled = false;
+                    btn.innerHTML = '<span>Gửi lời chúc</span> 💌';
+                }
+            });
+
+        } else {
+            // ---- FALLBACK MODE (localStorage khi chưa cấu hình Firebase) ----
+            firebaseNotice.classList.add('show');
+            wishesLoading.style.display = 'none';
+
+            const defaultWishes = [
+                { name: 'Một người ngưỡng mộ ẩn danh', dept: '', message: 'Chúc tất cả chị em VIB một ngày 8/3 thật vui, thật đẹp và ngập tràn yêu thương! 🌸', timestamp: null },
+                { name: 'Anh Thắng', dept: 'IT Department', message: 'Cảm ơn các chị em đã luôn kiên nhẫn với mấy cái lỗi hệ thống 😄 Chúc 8/3 vui vẻ!', timestamp: null },
+                { name: 'Ẩn danh', dept: '', message: 'Những đóa hoa đẹp nhất hôm nay xin dành tặng cho những người phụ nữ tuyệt vời nhất – chị em VIB! 💐', timestamp: null },
+            ];
+
+            let localWishes = JSON.parse(localStorage.getItem('vib83-wishes') || 'null') || defaultWishes;
+
+            function renderLocal() {
+                wishesList.innerHTML = localWishes.map(renderWishItem).join('');
+            }
+            renderLocal();
+
+            wishForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name    = document.getElementById('wishName').value.trim();
+                const dept    = document.getElementById('wishDept').value.trim();
+                const message = document.getElementById('wishMessage').value.trim();
+
+                if (!message) return;
+
+                localWishes.unshift({ name: name || 'Ẩn danh', dept, message, timestamp: null });
+                localStorage.setItem('vib83-wishes', JSON.stringify(localWishes));
+                renderLocal();
+
+                wishForm.style.display = 'none';
+                formSuccess.classList.add('show');
+                burstConfetti();
+                showToast('💌 Lời chúc đã lưu (chế độ offline)!');
+
+                setTimeout(() => {
+                    wishForm.reset();
+                    wishForm.style.display = 'block';
+                    formSuccess.classList.remove('show');
+                }, 4000);
+            });
+        }
+
+        // ========== CONFETTI BURST ==========
+        function burstConfetti() {
+            const colors = ['#f48fb1', '#ce93d8', '#ffd54f', '#80cbc4', '#ff8a65', '#e1bee7', '#ffcdd2'];
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.cssText = `
+                    position: fixed;
+                    top: 50%;
+                    left: 50%;
+                    width: ${Math.random() * 10 + 5}px;
+                    height: ${Math.random() * 10 + 5}px;
+                    background: ${colors[Math.floor(Math.random() * colors.length)]};
+                    border-radius: ${Math.random() > 0.5 ? '50%' : '2px'};
+                    pointer-events: none;
+                    z-index: 10001;
+                    animation: none;
+                `;
+                document.body.appendChild(confetti);
+
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = Math.random() * 300 + 200;
+                const vx = Math.cos(angle) * velocity;
+                const vy = Math.sin(angle) * velocity;
+                const rotation = Math.random() * 360;
+
+                let startTime = null;
+                function animateConfetti(time) {
+                    if (!startTime) startTime = time;
+                    const elapsed = (time - startTime) / 1000;
+                    const x = vx * elapsed;
+                    const y = vy * elapsed + 0.5 * 800 * elapsed * elapsed;
+                    const opacity = Math.max(0, 1 - elapsed * 0.8);
+                    confetti.style.transform = `translate(${x}px, ${y}px) rotate(${rotation * elapsed}deg)`;
+                    confetti.style.opacity = opacity;
+                    if (opacity > 0) {
+                        requestAnimationFrame(animateConfetti);
+                    } else {
+                        confetti.remove();
+                    }
+                }
+                requestAnimationFrame(animateConfetti);
+            }
+        }
+
+        // ========== TOAST ==========
+        const toastEl = document.getElementById('toast');
+        function showToast(message) {
+            toastEl.textContent = message;
+            toastEl.classList.add('show');
+            setTimeout(() => toastEl.classList.remove('show'), 3000);
+        }
+
+        // ========== SHARE FUNCTIONS ==========
+        window.shareOnFacebook = () => {
+            const url = encodeURIComponent(window.location.href);
+            const text = encodeURIComponent('Chúc Mừng Ngày 8/3 – Ngày Quốc tế Phụ nữ! 🌸 Từ VIB – Vietnam International Bank');
+            window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}&quote=${text}`, '_blank', 'width=600,height=400');
+        };
+
+        window.shareOnZalo = () => {
+            const url = encodeURIComponent(window.location.href);
+            const text = encodeURIComponent('Chúc Mừng Ngày 8/3 – Ngày Quốc tế Phụ nữ! 🌸 Từ VIB');
+            window.open(`https://zalo.me/share?url=${url}&title=${text}`, '_blank', 'width=600,height=400');
+        };
+
+        window.copyLink = () => {
+            navigator.clipboard.writeText(window.location.href).then(() => {
+                showToast('🔗 Đã sao chép link thành công!');
+            }).catch(() => {
+                // Fallback
+                const textarea = document.createElement('textarea');
+                textarea.value = window.location.href;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast('🔗 Đã sao chép link!');
+            });
+        };
+
+        // ========== SMOOTH SCROLL FOR CTA ==========
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ========== PARALLAX EFFECT ON HERO ==========
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+            const hero = document.querySelector('.hero-content');
+            if (hero && scrollY < window.innerHeight) {
+                hero.style.transform = `translateY(${scrollY * 0.15}px)`;
+                hero.style.opacity = 1 - (scrollY / window.innerHeight) * 0.5;
+            }
+        });
+
+        // ========== QUOTE CARD CONFETTI BURST ON HOVER ==========
+        document.querySelectorAll('.quote-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const dots = card.querySelectorAll('.confetti-dot');
+                dots.forEach(dot => {
+                    dot.style.animation = 'none';
+                    void dot.offsetWidth; // trigger reflow
+                    dot.style.animation = 'confettiBurst 0.8s ease forwards';
+                });
+            });
+        });
+
+    });
+    </script>
+</body>
+</html>
